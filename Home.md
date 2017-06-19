@@ -24,6 +24,13 @@ Git was created for linux development.
 
 ![](https://git-scm.com/figures/18333fig0106-tn.png)
 
+3 tree branch:
+
++ working 
++ stage index 
++ repository
+
+
 ![](http://sungsoo.github.io/images/three-tree-commit.png)
 
 
@@ -123,3 +130,21 @@ Mete los cambios de `2_nombre_de_tu_rama` en master
 `git merge origin 2_nombre_de_tu_rama`
  
 Si haces un commit estarás subiendo los cambios al repositorio a la rama master. Pero mejor no lo hagas. Espera a que el encargado del repositorio se encargue de hacer los merges.
+
+# Otras cosas de git ¿preguntas
+
++ .gitignore
++ config
++ Branches
++ Git init
++ Origin y master
++ Fetch and merge
++ hash
++ master
+
+
+# Recursos
+
++ Qué poner en el mensaje de tu commit https://chris.beams.io/posts/git-commit/
++ Chuleta: http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf 
++ Libro https://git-scm.com/book/en/v2
