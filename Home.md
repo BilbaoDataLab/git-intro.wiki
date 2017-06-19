@@ -2,9 +2,29 @@
 Introducción a los sistemas de control de versiones: un poco de historia y cómo funciona Git a nivel general.
 
 Referencias:
-
 + https://git-scm.com/book/es/v1/Empezando-Acerca-del-control-de-versiones 
 + https://git-scm.com/book/es/v1/Empezando-Fundamentos-de-Git 
+
+## Un poco de historia de los sistemas de control de versiones
+
+The history of control version systems: SCSS 1972, RCS 1982, CVS 1986-1990, SVN 2000, (SCM 2000), Git 2005
+Git was created for linux development.
+
+![](https://git-scm.com/figures/18333fig0101-tn.png)
+
+![](https://git-scm.com/figures/18333fig0102-tn.png)
+
+![](https://git-scm.com/figures/18333fig0103-tn.png)
+
+![](https://git-scm.com/figures/18333fig0104-tn.png)
+
+... y git llegó:
+
+![](https://git-scm.com/figures/18333fig0105-tn.png)
+
+![](https://git-scm.com/figures/18333fig0106-tn.png)
+
+
  
 # Taller
  
@@ -15,7 +35,7 @@ Referencias:
 3. Poner tu nombre de usuario de git en esta hoja de cálculo https://docs.google.com/spreadsheets/d/1KdEIsxDwNQjuseTTRoZbLinJYH5hsyZ9Jszy1dO0smI/edit#gid=0 
  
 ### Clonar el respositorio
-`git clone https://github.com/BilbaoDataLab/git-intro.git` 
+git clone https://github.com/BilbaoDataLab/git-intro.git 
  
 Ahora tienes los archivos del repositorio en tu ordenador (local).
  
