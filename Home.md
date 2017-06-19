@@ -21,11 +21,15 @@ Ahora tienes los archivos del repositorio en tu ordenador (local).
  
 ### Añade un dato: tu usuario
 Modifica el archivo data.csv y añade tus datos en una última fila:
+
 `estela,0,4,#002464`
+
 Que significa que el “Name” es estela, el número de “sesiones” es 0, su nivel de git es “4” y el color elegido es #002464 (mira aquí cómo es un HEX color).
  
 Añade los datos a tu repositorio local:
+
 `git add data.csv`
+
 `git commit -m 'añade datos para estela'`
  
 Sube los cambios a “origin” que es el repositorio en github.com.
@@ -52,36 +56,48 @@ Comprueba en la lista de cambios (https://github.com/BilbaoDataLab/git-intro/com
 ## Crea una rama para añadir colaboradores
  
 Crea la rama `2_numeroteca_colabora`, cambia `numeroteca` por tu nombre de usuario:
+
 `git branch 2_numeroteca_colabora`
  
 Cambia a la rama `2_numeroteca_colabora`
+
 `git checkout 2_numeroteca_colabora`
  
 Ahora estás en el mismo sitio, la rama `2_numeroteca_colabora` apunta al mismo sitio que el master. Pero aún no has hecho ningún cambio.
  
 Entra en `index.html` y  añade a la lista de colaboradores:
+
 `tunombredeusuario<br>`
+
 al final de la lista.
+
 Si vas abres el `index.html` en tu navegador podrás ver que ahora tu nombre de usuario aparece listado.
  
 Ahora tienes que añadir tus cambios.
+
 `git add index.htm`
+
 `git commit -m 'añade tunombreusuario como colaborador #2'`
+
 Pones “#2” para que el mensaje de tu commit avise al issue creado de que está relacionado con #2 Crea listado de colaboradores https://github.com/BilbaoDataLab/git-intro/issues/2 
  
 Sube tus cambios al repositorio
+
 `git push origin 2_nombre_de_tu_rama`
  
 Ahora podrás ver la rama en github.
  
 Visualiza en local tus ramas:
+
 `git log --oneline --decorate --graph --all`
  
 Ahora puedes juntar las dos ramas que tienes.
 Cambia a la rama `master`:
+
 `git checkout master`
  
 Mete los cambios de `2_nombre_de_tu_rama` en master
+
 `git merge origin 2_nombre_de_tu_rama`
  
 Si haces un commit estarás subiendo los cambios al repositorio a la rama master. Pero mejor no lo hagas. Espera a que el encargado del repositorio se encargue de hacer los merges.
