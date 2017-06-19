@@ -44,7 +44,7 @@ Git was created for linux development.
 3. Poner tu nombre de usuario de git en esta hoja de cálculo https://docs.google.com/spreadsheets/d/1KdEIsxDwNQjuseTTRoZbLinJYH5hsyZ9Jszy1dO0smI/edit#gid=0 
  
 ### Clonar el respositorio
-git clone https://github.com/BilbaoDataLab/git-intro.git 
+`git clone https://github.com/BilbaoDataLab/git-intro.git `
  
 Ahora tienes los archivos del repositorio en tu ordenador (local).
  
