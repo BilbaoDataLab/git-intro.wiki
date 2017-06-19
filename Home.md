@@ -24,6 +24,8 @@ Git was created for linux development.
 
 ![](https://git-scm.com/figures/18333fig0106-tn.png)
 
+![](http://sungsoo.github.io/images/three-tree-commit.png)
+
 
  
 # Taller
